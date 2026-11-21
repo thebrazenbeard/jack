@@ -13,6 +13,8 @@ from pathlib import Path
 import random
 import re
 
+import utils.transport
+import utils.session
 SCHEMA = "JACK_ANALYTIC_MODEL_V1"
 SOURCE_SCHEMA = "JACK_EVIDENCE_INDEX_V1"
 WORD = re.compile(r"[A-Za-z0-9]+(?:'[A-Za-z0-9]+)?")
